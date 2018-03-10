@@ -1,4 +1,4 @@
-![](https://github.com/Arti3DPlayer/USBDeviceSwift/blob/master/STM32DeviceExample/Media/stm32example.gif)
+![](https://github.com/Arti3DPlayer/USBDeviceSwift/blob/master/CleanFlightSerialExample/Media/serialCFExample.gif)
 
 Create `SerialDeviceMonitor` object globally and run monitor in new thread for listen Serial devices
 
